@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@keyframes swimAcross {
+  0% {
+    transform: translateX(-15vw) translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateX(50vw) translateY(-12px) rotate(-3deg);
+  }
+  100% {
+    transform: translateX(115vw) translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-swim {
+  animation: swimAcross 22s linear infinite;
+}
+
+.animate-swim-delayed {
+  animation: swimAcross 28s linear infinite;
+  animation-delay: 8s;
+}
+
+.animate-float {
+  animation: floatSlow 4s ease-in-out infinite;
+}

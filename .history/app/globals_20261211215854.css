@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+@keyframes floatSlow {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow {
+    animation: none;
+  }
+}
+
+@keyframes starTwinkle {
+
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes celestialGlow {
+
+  0%,
+  100% {
+    opacity: 0.78;
+    transform: scale(0.98);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+.animate-star-twinkle-a {
+  animation: starTwinkle 4.6s ease-in-out infinite;
+}
+
+.animate-star-twinkle-b {
+  animation: starTwinkle 6.2s ease-in-out infinite 1.4s;
+}
+
+.animate-star-twinkle-c {
+  animation: starTwinkle 5.4s ease-in-out infinite 2.6s;
+}
+
+.animate-celestial-glow {
+  animation: celestialGlow 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .animate-star-twinkle-a,
+  .animate-star-twinkle-b,
+  .animate-star-twinkle-c,
+  .animate-celestial-glow {
+    animation: none;
+  }
+}

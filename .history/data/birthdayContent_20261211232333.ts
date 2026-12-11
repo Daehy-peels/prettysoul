@@ -1,0 +1,1 @@
+c:\Users\ASUS\Shalalaland\sunset.jpg c:\Users\ASUS\Shalalaland\beach.jpg c:\Users\ASUS\Shalalaland\bus.jpg c:\Users\ASUS\Shalalaland\goofy1.jpg c:\Users\ASUS\Shalalaland\goofy2.jpg c:\Users\ASUS\Shalalaland\matcha.jpg c:\Users\ASUS\Shalalaland\peace.jpg c:\Users\ASUS\Shalalaland\smile.jpg
